@@ -60,7 +60,7 @@ export const SlugEdit: FC<CustomSlugTypes> = ({
         <StyledCustomInput
           id={property.path}
           name={property.path}
-          value={inputValue}
+          value={inputValue ?? ""}
           onChange={handleInput}
         />
         <StyledGenerateButton variant="outlined" onClick={generateSlug}>
